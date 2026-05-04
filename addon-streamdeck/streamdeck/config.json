@@ -1,0 +1,35 @@
+{
+  "name": "Stream Deck Read Profiles",
+  "version": "0.1.0",
+  "slug": "streamdeck_read_profiles",
+  "description": "Reads Elgato Stream Deck profiles and exposes them via a REST API",
+  "url": "https://github.com/drfletcher2k/hassio.addons/blob/master/addon-streamdeck/streamdeck/README.md",
+  "ingress": false,
+  "panel_icon": "mdi:view-grid",
+  "homeassistant": "0.110.0",
+  "arch": [
+    "aarch64",
+    "amd64",
+    "armhf",
+    "armv7"
+  ],
+  "map": [
+    "config:rw"
+  ],
+  "ports": {
+    "8099/tcp": 8099
+  },
+  "ports_description": {
+    "8099/tcp": "REST API port"
+  },
+  "startup": "services",
+  "boot": "manual",
+  "options": {
+    "profiles_path": "/config/streamdeck/profiles",
+    "api_port": 8099
+  },
+  "schema": {
+    "profiles_path": "str",
+    "api_port": "int"
+  }
+}

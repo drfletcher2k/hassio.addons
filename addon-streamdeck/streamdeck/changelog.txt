@@ -1,0 +1,5 @@
+## 0.1.0
+
+- Initial release
+- Read Stream Deck profile files (.sdProfile) from configurable path
+- REST API to list and retrieve profile contents
